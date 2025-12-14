@@ -8,8 +8,8 @@ import numpy as np
 
 
 
-X = np.load("../PreProcessing_DataSet/features.npy")
-y = np.load("../PreProcessing_DataSet/labels.npy")
+X = np.load("../features/features.npy")
+y = np.load("../features/labels.npy")
 
 
 scaler = StandardScaler()

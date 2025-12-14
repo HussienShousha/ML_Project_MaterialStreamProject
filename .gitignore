@@ -1,8 +1,9 @@
-./dataset
-./augmented_dataset
+# Datasets (raw and augmented)
+dataset/
+augmented_dataset/
 
-./PreProcessing_DataSet/features.npy
+# Generated features
+features/
 
-./PreProcessing_DataSet/lables.npy
-
-./data_exploration.py
+# Local analysis scripts
+data_exploration.py

@@ -3,12 +3,14 @@ import cv2
 import numpy as np
 import color_histogram_function
 import lbp_histogram_function
+import cnn_feature_function
+
 
 DATA_PATH = "../augmented_dataset"
 class_names = ["cardboard", "glass", "metal", "paper", "plastic", "trash"]
 
 
-folder_path = os.path.dirname(os.path.abspath(__file__))
+folder_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../features")
 
 
 
@@ -51,8 +53,8 @@ def vector_of_data():
                 gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
                 texture_attribute = lbp_histogram_function.lbp_histogram(gray)
 
-
-                combined_feature = np.hstack([color_attribute, texture_attribute])
+                cnn_attribute = cnn_feature_function.cnn_features(image)
+                combined_feature = np.hstack([color_attribute, texture_attribute,cnn_attribute])
 
                 X.append(combined_feature)
                 y.append(label)

@@ -12,7 +12,6 @@ when you run any file use that:
 python <any file>.py
 
 first of all download dataset from pdf of project and then put it in project folder,
-make a folder called features in project root
 
 run those files in order:
 

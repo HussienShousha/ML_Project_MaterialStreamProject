@@ -1,9 +1,18 @@
 # Datasets (raw and augmented)
-dataset/
-augmented_dataset/
+/dataset/
+
+
+/augmented_dataset/cardboard/
+/augmented_dataset/glass/
+/augmented_dataset/metal/
+/augmented_dataset/paper/
+/augmented_dataset/plastic/
+/augmented_dataset/trash/
+
 
 # Generated features
-features/
+/features/features.npy
+/features/labels.npy
 
 # Local analysis scripts
-data_exploration.py
+/data_exploration.py

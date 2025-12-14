@@ -12,7 +12,7 @@ when you run any file use that:
 python <any file>.py
 
 first of all download dataset from pdf of project and then put it in project folder,
-
+create two folders at first at project root called <features> and <augmented_dataset>
 run those files in order:
 
 cd PreProcessing_DataSet

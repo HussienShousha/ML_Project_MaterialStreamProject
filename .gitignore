@@ -2,12 +2,7 @@
 /dataset/
 
 
-/augmented_dataset/cardboard/
-/augmented_dataset/glass/
-/augmented_dataset/metal/
-/augmented_dataset/paper/
-/augmented_dataset/plastic/
-/augmented_dataset/trash/
+/augmented_dataset/
 
 
 # Generated features

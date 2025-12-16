@@ -18,7 +18,7 @@ def cnn_features(image):
     image = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
     image = cv2.resize(image, IMG_SIZE)
     image = np.expand_dims(image, axis=0)
-    image = preprocess_input(image)
-
+    image = preprocess_input(image)  # normalizes properly
     features = cnn_model.predict(image, verbose=0)
     return features.flatten()
+

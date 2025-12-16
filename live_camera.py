@@ -3,8 +3,8 @@ import numpy as np
 import joblib
 from PreProcessing_DataSet.feature_extraction import extract_combined_features
 
-scaler = joblib.load("models/knn_material_classifier_scaler.joblib")
-model = joblib.load("models/knn_material_classifier.joblib")
+scaler = joblib.load("models/svm_material_classifier_scaler.joblib")
+model = joblib.load("models/svm_material_classifier.joblib")
 
 class_names = ["cardboard", "glass", "metal", "paper", "plastic", "trash", "unknown"]
 

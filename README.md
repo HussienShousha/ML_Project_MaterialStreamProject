@@ -112,12 +112,16 @@ This command:
 
 ```bash
 python -m ML_Algorithms.svm_algo
+
+or
+
+python -m ML_Algorithms.knn_algo
 ```
 
 ### 3️⃣ Run real-time classification (Live Camera)
 
 This script:
-- Loads the trained SVM model and scaler
+- Loads the trained SVM model (or knn) and scaler
 - Captures frames from the webcam
 - Extracts features per frame
 - Predicts the material class in real time
@@ -128,20 +132,6 @@ python .\live_camera.py
 
 ---
 
-## 💾 Model Files (Competition Submission)
-
-The following files are generated after training and are required for submission:
-
-- `svm_material_classifier.joblib`
-- `svm_material_classifier_scaler.joblib`
-
-These files contain the trained model and preprocessing pipeline.
-
-**Exact submission statement:**
-
-> “The final submission includes the trained SVM classifier and its corresponding feature scaler, serialized using joblib, enabling reproducible inference without retraining.”
-
----
 
 ## 📊 Feature Extraction Details
 
@@ -203,5 +193,5 @@ All required libraries are listed in `requirements.txt`, including:
 
 ---
 
-📌 **Author**: MaterialStream Project Team
+
 

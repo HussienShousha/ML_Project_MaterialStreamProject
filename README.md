@@ -182,16 +182,7 @@ All required libraries are listed in `requirements.txt`, including:
 - Scikit-image
 - Joblib
 
----
 
-## ✅ Final Notes
-
-- No retraining is required for inference
-- Models are fully reproducible
-- Codebase is modular and extensible
-- Ready for academic evaluation and competition submission
-
----
 
 
 

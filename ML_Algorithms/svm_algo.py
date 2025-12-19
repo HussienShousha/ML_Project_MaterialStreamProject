@@ -43,7 +43,5 @@ os.makedirs(MODELS_FOLDER, exist_ok=True)
 scaler_path = os.path.join(MODELS_FOLDER, "svm_material_classifier_scaler.joblib")
 model_path = os.path.join(MODELS_FOLDER, "svm_material_classifier.joblib")
 
-joblib.dump(scaler, scaler_path)
-joblib.dump(svm, model_path)
-
-
+joblib.dump(scaler, scaler_path, compress=3)
+joblib.dump(svm, model_path, compress=3)

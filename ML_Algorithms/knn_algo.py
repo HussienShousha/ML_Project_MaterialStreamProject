@@ -37,6 +37,5 @@ print(f"\nAccuracy: {accuracy*100:.2f}%")
 MODELS_FOLDER = os.path.abspath(os.path.join(os.path.dirname(__file__), "../models"))
 os.makedirs(MODELS_FOLDER, exist_ok=True)
 
-joblib.dump(knn, os.path.join(MODELS_FOLDER, "knn_material_classifier.joblib"))
-joblib.dump(scaler, os.path.join(MODELS_FOLDER, "knn_material_classifier_scaler.joblib"))
-
+joblib.dump(knn, os.path.join(MODELS_FOLDER, "knn_material_classifier.joblib"), compress=3)
+joblib.dump(scaler, os.path.join(MODELS_FOLDER, "knn_material_classifier_scaler.joblib"), compress=3)
